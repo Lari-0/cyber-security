@@ -1,0 +1,287 @@
+body {
+    background-color: #f6f8fa;
+    font-family: Arial, sans-serif;
+    color: #1f2328;
+
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+/* Карточки */
+div {
+    background-color: #ffffff;
+    margin: 16px 0;
+    padding: 22px;
+    border-radius: 12px;
+
+    border: 1px solid #e1e4e8;
+
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.2s ease;
+}
+
+/* Заголовок */
+h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Подзаголовки */
+h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* Обычные ссылки (если будут) */
+a {
+    text-decoration: none;
+}
+
+/*  ТЁМНЫЕ ПЛАШКИ ССЫЛОК */
+.tag {
+    display: inline-block;
+    margin-top: 8px;
+    margin-right: 8px;
+    padding: 6px 12px;
+
+    background-color: #1f2328;
+    color: #ffffff;
+
+    border-radius: 20px;
+    font-size: 13px;
+
+    transition: all 0.2s ease;
+}
+
+/* hover для тегов */
+.tag:hover {
+    background-color: #2f81f7;
+    transform: translateY(-2px);
+}
+
+/* Список */
+ul {
+    padding-left: 18px;
+}
+
+li {
+    margin: 5px 0;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding:14px 20px;
+    margin-bottom:20px;
+
+    background-color: #ffffff;
+    border: 1px solid #e1e4e8;
+    border-radius: 12px;
+    box-shadow: 0 1 px 3px rgda(0, 0, 0, 0.08);
+}
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1f2328;
+}
+.nav {
+    display: flex;
+    gap: 15px;
+}
+.nav-link {
+    text-decoration: none;
+    color:#1f2328;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color:#2f81f7
+}
+.btn {
+    background-color: #2f81f7;
+    color: white;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #1f6fed;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #2b3440;
+}
+
+/* Контейнер страницы (если используешь) */
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+/* HEADER */
+.header {
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+
+    background-color: #ffffff;
+    border: 1px solid #e6eaf0;
+    border-radius: 12px;
+
+    padding: 15px;
+    margin-bottom: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #2b3440;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #3b5bdb;
+}
+
+/* LOGO */
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2b3440;
+}
+
+/* CARDS */
+div {
+    background-color: #ffffff;
+    margin: 16px 0;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e6eaf0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* HEADINGS */
+h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #3b5bdb;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 40px 0 20px;
+    color: #3b5bdb;
+}
+
+h3 {
+    font-size: 18px;
+    margin: 30px 0 15px;
+    color: #3b5bdb;
+    border-left: 4px solid #3b5bdb;
+    padding-left: 12px;
+}
+
+/* TEXT */
+p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+    color: #4a5568;
+}
+
+/* LIST */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* TAGS */
+.tag {
+    display: inline-block;
+    margin: 8px 8px 0 0;
+    padding: 6px 12px;
+
+    background-color: #eef2ff;
+    color: #3b5bdb;
+
+    border-radius: 20px;
+    font-size: 13px;
+
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.tag:hover {
+    background-color: #3b5bdb;
+    color: #ffffff;
+}
+
+/* BUTTON */
+.btn {
+    background-color: #3b5bdb;
+    color: white;
+
+    padding: 8px 14px;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #2f4fd6;
+}
+
+/* SMOOTH TRANSITION */
+* {
+    transition: all 0.2s ease;
+}
+
+/* Теги */
+.tag {
+    display: inline-block;
+    margin: 8px 8px 0 0;
+    padding: 6px 12px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.tag:hover {
+    background-color: #2f81f7;
+}
+
+/* Плавный переход */
+* {
+    transition: all 0.2s ease;
+}
